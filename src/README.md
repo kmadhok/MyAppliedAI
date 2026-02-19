@@ -12,7 +12,11 @@ src/
     ├── feature_extraction.py    # Column feature extraction (Phase 2, DONE)
     ├── similarity_model.py      # Similarity scoring model (Phase 2, DONE)
     ├── join_validator.py        # Join candidate validation (Phase 3, DONE)
-    └── cli.py                   # CLI interface (Phase 4, TODO)
+    ├── cli.py                   # CLI interface (Phase 4, DONE)
+    └── evaluation.py            # Evaluation framework (Phase 4, DONE)
+
+examples/
+└── demo.py                      # End-to-end demo script (Phase 4, DONE)
 ```
 
 ## Installation
@@ -70,4 +74,4 @@ This project follows PEP 8 conventions. Consider using `black` and `isort` for c
 - **Phase 1**: ✅ Complete (Dataset Selection, Survey, Feature Extraction Design)
 - **Phase 2**: ✅ Complete (Schema Extractor, Feature Extraction, Similarity Model)
 - **Phase 3**: ✅ Complete (Join Validation, SQL Query Runner, Validation Heuristics)
-- **Phase 4**: ⏳ TODO (Evaluation, CLI/UI, Demo)
+- **Phase 4**: ✅ Complete (Evaluation, CLI/UI, Demo)

@@ -13,6 +13,8 @@ from . import schema_extractor
 from . import feature_extraction
 from . import similarity_model
 from . import join_validator
+from . import evaluation
+from . import cli
 
 # Main exports from join_validator (Phase 3)
 from .join_validator import (
@@ -23,12 +25,24 @@ from .join_validator import (
     JoinCandidateGenerator,
 )
 
+# Main exports from evaluation (Phase 4)
+from .evaluation import (
+    GroundTruthJoin,
+    EvaluationResult,
+    JoinPrediction,
+    EvaluationDataset,
+    Evaluator,
+    ReportGenerator,
+)
+
 __all__ = [
     # Modules
     'schema_extractor',
     'feature_extraction',
     'similarity_model',
     'join_validator',
+    'evaluation',
+    'cli',
     
     # From join_validator
     'JoinCandidate',
@@ -36,4 +50,12 @@ __all__ = [
     'SQLQueryRunner',
     'JoinValidator',
     'JoinCandidateGenerator',
+    
+    # From evaluation
+    'GroundTruthJoin',
+    'EvaluationResult',
+    'JoinPrediction',
+    'EvaluationDataset',
+    'Evaluator',
+    'ReportGenerator',
 ]
